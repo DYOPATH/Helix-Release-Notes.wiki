@@ -1,4 +1,4 @@
-# Helix Changes for version 23.3
+# Changes for version 23.3
 
 ## Consent for data collection
 When you log on to BMC Helix ITSM Insights for the first time, select whether you want to allow the product to collect information about your product usage. By default, data collection is enabled.
